@@ -1,0 +1,1 @@
+Brute-Force Attack Detector. A Python tool that reads server login logs, finds IP addresses with too many failed logins in a short time, and writes a security report. To run it, type: python brute_force_detector.py --demo
